@@ -65,4 +65,135 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 Naturkompass24 is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://naturkompass24.de
+
+**Areas:** Company · Health · Insurance · Germany · NaturalMedicine
+
+## Naturkompass24 on APIs.io
+
+Everything profiled for Naturkompass24 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/naturkompass24-de/](https://apis.io/providers/naturkompass24-de/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Naturkompass24 Abzug API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-abzug-api/) — The Abzug API from Naturkompass24, for abzug.
+- [Naturkompass24 Änderungen API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-anderungen-api/) — The Änderungen API from Naturkompass24, for änderungen.
+- [Naturkompass24 Arzneipflanzen API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-arzneipflanzen-api/) — The Arzneipflanzen API from Naturkompass24, for arzneipflanzen.
+- [Naturkompass24 Bonus API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-bonus-api/) — The Bonus API from Naturkompass24, for bonus.
+- [Naturkompass24 Erstattung API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-erstattung-api/) — The Erstattung API from Naturkompass24, for erstattung.
+- [Naturkompass24 Evidenz API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-evidenz-api/) — The Evidenz API from Naturkompass24, for evidenz.
+- [Naturkompass24 Kassen API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-kassen-api/) — The Kassen API from Naturkompass24, for kassen.
+- [Naturkompass24 Quellen API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-quellen-api/) — The Quellen API from Naturkompass24, for quellen.
+- [Naturkompass24 Suche und Antwort API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-suche-und-antwort-api/) — The Suche und Antwort API from Naturkompass24, for suche und antwort.
+- [Naturkompass24 Verfahren API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-verfahren-api/) — The Verfahren API from Naturkompass24, for verfahren.
+- [Naturkompass24 Verzeichnis API](https://apis.io/apis/naturkompass24-de/naturkompass24-de-verzeichnis-api/) — The Verzeichnis API from Naturkompass24, for verzeichnis.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Naturkompass24 Agentic Access](https://apis.io/agentic-access/naturkompass24-de/naturkompass24-de-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AenderungDetail](https://apis.io/schemas/naturkompass24-de/naturkompass24-de-aenderung-detail/)
+- [AenderungenListe](https://apis.io/schemas/naturkompass24-de/naturkompass24-de-aenderungen-liste/)
+- [Antwort](https://apis.io/schemas/naturkompass24-de/naturkompass24-de-antwort/)
+- [Kennzahlen](https://apis.io/schemas/naturkompass24-de/naturkompass24-de-kennzahlen/)
+- [Suchergebnis](https://apis.io/schemas/naturkompass24-de/naturkompass24-de-suchergebnis/)
+- [Verzeichnis](https://apis.io/schemas/naturkompass24-de/naturkompass24-de-verzeichnis/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Naturkompass24 De Context](https://apis.io/jsonld/naturkompass24-de/naturkompass24-de-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Naturkompass24 API Rules](https://apis.io/rules/naturkompass24-de/naturkompass24-de-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Naturkompass24 Domain Security](https://apis.io/security/naturkompass24-de/naturkompass24-de-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://naturkompass24.de)
+- [Documentation](https://naturkompass24.de/de/schnittstelle)
+- [Getting started](https://naturkompass24.de/de/)
+- [API reference](https://api.naturkompass24.de/v1/openapi.json)
+- [Pricing](https://naturkompass24.de/de/tarife)
+- [Support](https://naturkompass24.de/de/kontakt)
+- [Terms of service](https://naturkompass24.de/de/agb)
+- [Privacy policy](https://naturkompass24.de/de/datenschutz)
+
+## API Evangelist rating
+
+**Kin Score 44.2** — developing · rubric 0.30.0 · scored 2026-11-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 69.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 25.5 |
+
+**Agent readiness 41.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 11.4** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/naturkompass24-de/](https://apis.io/providers/naturkompass24-de/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Naturkompass24: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/naturkompass24-de/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
